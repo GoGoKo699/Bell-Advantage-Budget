@@ -1,0 +1,10 @@
+# How much Bell advantage can one source supply?
+
+> For fixed finite two-player games with fresh inputs, the sum of positive expected score excesses is at most 2 ln(2)/p times consumed entanglement of formation in bits, with p the smallest positive question probability.
+
+- [Question and assumptions](README.md)
+- [Scientific argument](science/result.md) — How can one charge an advantage to measured information?
+- [Learning route](learning/README.md) — What resource remains after a round?
+- [Related work](references/README.md)
+- [Reproduction](verification/README.md)
+- [Code](verification/check.py)
