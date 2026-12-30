@@ -14,6 +14,12 @@ Run `python3 verification/check.py` with Python 3.10 or later to enumerate a bia
 
 [Sources and connections](references/README.md) · [How to check the calculation](verification/README.md)
 
+## Sequential use of dephased Bell pairs
+
+One visibility-1/2 pair has total unconditional CHSH excess at most √5 − 2, even with adaptive weak instruments across arbitrarily many rounds. The general collective budget remains open.
+
+[Derivation](science/sequential-budget.md) · [Collective-CHSH-Limit](https://github.com/GoGoKo699/Collective-CHSH-Limit)
+
 ## Purpose and contact
 
 This repository serves as a record of the work and a guide for the author’s self-directed learning. For discussion or potential collaboration, please contact Ruge Lin at [gogoko699@gmail.com](mailto:gogoko699@gmail.com).

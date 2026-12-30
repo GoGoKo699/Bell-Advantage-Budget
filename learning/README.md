@@ -78,4 +78,10 @@ Follow the [construction and proof](../science/result.md), then compare the [fin
 
 **M30** · Determine which steps break if the next questions are predictable.
 
+**Application.** Quantify concurrence lost when a biased instrument obtains a binary outcome. Sum the resulting potential differences over histories. [Check the argument](../science/sequential-budget.md).
+
 [Return to the result](../README.md)
+
+## Sequential use of dephased Bell pairs
+
+Read N. Brunner et al., [*Bell nonlocality*](https://arxiv.org/pdf/1303.2849), v3, §§II.C.1 and III.A.1–3. Quantify concurrence lost when a biased instrument obtains a binary outcome. Sum the resulting potential differences over histories. Then follow the [joint argument](../science/sequential-budget.md).
